@@ -1,7 +1,7 @@
 {
   "name": "zotero-cite-preview-resizer",
   "type": "module",
-  "version": "1.1.2",
+  "version": "1.1.3",
   "description": "Resize Zotero cite/preview popups with drag and prefs",
   "config": {
     "addonName": "Zotero Cite Preview Resizer",
@@ -30,7 +30,7 @@
     "update-deps": "npm update --save"
   },
   "dependencies": {
-    "zotero-plugin-toolkit": "5.2.0"
+    "zotero-plugin-toolkit": "6.0.0"
   },
   "devDependencies": {
     "@types/chai": "^5.2.3",

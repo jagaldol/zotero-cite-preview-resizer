@@ -33,6 +33,8 @@ jobs:
         run: |
           npm run build
 
+      - name: Check packaged extension for legacy toolkit bridges
+        run: python3 .github/scripts/check-xpi.py .scaffold/build/zotero-cite-preview-resizer.xpi
       - name: Release to GitHub
         run: |
           npm run release
